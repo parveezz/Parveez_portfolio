@@ -1,3 +1,4 @@
+
 import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -22,6 +23,11 @@ export const metadata = {
   ],
   authors: [{ name: "Shaik Parveez", url: baseUrl }],
   creator: "Shaik Parveez",
+
+  verification: {
+    google: "FUcO8XwwmQgW-fv6vOJWSpfmVq-QaKyIl-KQRO3x0uE",
+  },
+
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -90,7 +96,11 @@ export default function RootLayout({ children }) {
     <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
         <link
           href="https://fonts.googleapis.com/css2?family=Grandstander:wght@900&family=Inter:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
@@ -100,7 +110,10 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="antialiased min-h-screen flex flex-col justify-between" suppressHydrationWarning>
+      <body
+        className="antialiased min-h-screen flex flex-col justify-between"
+        suppressHydrationWarning
+      >
         <Navbar />
         <main id="main-content" className="flex-1">
           {children}
